@@ -1,0 +1,7 @@
+# web-sys n'expose l'API Web Bluetooth qu'avec cette option (API marquée « instable » par web-sys).
+# Posée pour la cible WASM (interface) et pour la cible native de la machine de build (cargo test / clippy).
+[target.wasm32-unknown-unknown]
+rustflags = ["--cfg=web_sys_unstable_apis"]
+
+[target.x86_64-unknown-linux-gnu]
+rustflags = ["--cfg=web_sys_unstable_apis"]

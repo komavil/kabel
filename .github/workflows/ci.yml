@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# kabel — tests, web interface and Windows build on GitHub-hosted runners, on every push. Needs no secret and publishes
+# nothing: the files of the releases are built by scripts/build-app.sh.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+          components: clippy
+      - name: Tests and clippy
+        run: |
+          cargo test --workspace
+          cargo clippy --workspace --all-targets -- -D warnings
+          cargo clippy -p kabel-app --target wasm32-unknown-unknown -- -D warnings
+      - name: Web interface
+        run: |
+          V=$(sed -n 's/^wasm-bindgen = "=\([0-9.]*\)".*/\1/p' app/Cargo.toml)
+          cargo install wasm-bindgen-cli --version "$V" --locked
+          bash scripts/build-web.sh
+
+  windows:
+    needs: web
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: kabel.exe
+        run: |
+          V=$(sed -n 's/^wasm-bindgen = "=\([0-9.]*\)".*/\1/p' app/Cargo.toml)
+          cargo install wasm-bindgen-cli --version "$V" --locked
+          npm ci
+          npx tauri build --no-bundle

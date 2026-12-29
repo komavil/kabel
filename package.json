@@ -1,0 +1,17 @@
+{
+  "name": "kabel",
+  "version": "0.0.1-alpha",
+  "private": true,
+  "description": "kabel — étiquettes serveurs et câbles réseau pour Niimbot D110 (interface Rust/WebAssembly : PWA Web Bluetooth + appli Windows / Android Tauri)",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "build": "bash scripts/build-web.sh",
+    "dev": "bash scripts/dev-web.sh",
+    "test": "cargo test --workspace",
+    "tauri": "tauri",
+    "app": "bash scripts/build-app.sh"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1"
+  }
+}

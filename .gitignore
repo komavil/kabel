@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+*.zip
+src-tauri/target/
+src-tauri/gen/android/keystore.properties
+*.jks
+*.keystore
+build-*.log
+src-tauri/gen/android/.kotlin/
+src-tauri/gen/android/app/src/main/jniLibs/
+.local/
+core/target/
+/target/
+__pycache__/
+# schéma de capacités généré par Tauri lors d'une construction sous Linux (non livré : appli Windows / Android)
+src-tauri/gen/schemas/linux-schema.json

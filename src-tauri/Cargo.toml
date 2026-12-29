@@ -1,0 +1,66 @@
+[package]
+name = "kabel"
+version = "0.0.1-alpha"
+description = "kabel — étiquettes serveurs et câbles réseau pour Niimbot D110 (Windows, Android)"
+authors = ["Gregory Roche"]
+license = "AGPL-3.0-or-later"
+edition = "2021"
+
+# Bibliothèque : point d'entrée commun au bureau (main.rs) et à Android (mobile_entry_point).
+[lib]
+name = "kabel_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+# Bluetooth basse énergie natif : btleplug (Windows), backend Kotlin (Android). Version figée.
+tauri-plugin-blec = "=0.20.0"
+# Ouvrir une page / un fichier dans le navigateur du système : APK (Android) ou page de version (portable).
+tauri-plugin-opener = "2"
+# Exigé par generate_context! dès que tauri.conf.json a une section « plugins » (configuration de l'updater).
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }
+# Sauvegarde de l'application (.kbak v1) : format, destination, rétention (même code que la PWA).
+kabel-core = { path = "../core" }
+getrandom = "0.3"
+base64 = "0.22"
+
+# Phrase de passe des sauvegardes planifiées chiffrée par DPAPI (compte Windows).
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security_Cryptography"] }
+
+# Mise à jour intégrée (Windows installé) : télécharge l'installateur signé de la dernière version GitHub, vérifie
+# sa signature (minisign) et son empreinte (SHA256SUMS), l'installe en silence et relance l'appli. Bureau seulement (le plugin n'existe pas sur Android).
+[target.'cfg(any(target_os = "macos", windows, target_os = "linux"))'.dependencies]
+tauri-plugin-updater = "2"
+tauri-plugin-process = "2"
+# Section Mise à jour : SHA256SUMS de la release (mêmes reqwest / rustls ring que le plugin updater).
+reqwest = { version = "0.13", default-features = false }
+rustls = { version = "0.23", default-features = false, features = ["ring"] }
+
+# Binaire léger : optimisation taille, LTO, symboles retirés.
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# scrypt (N = 2^15) et AES-GCM en build de mise au point : sans optimisation, une sauvegarde prend plusieurs secondes.
+[profile.dev.package.scrypt]
+opt-level = 3
+[profile.dev.package.salsa20]
+opt-level = 3
+[profile.dev.package.sha2]
+opt-level = 3
+[profile.dev.package.pbkdf2]
+opt-level = 3
+[profile.dev.package.aes]
+opt-level = 3
+[profile.dev.package.aes-gcm]
+opt-level = 3
+[profile.dev.package.ruzstd]
+opt-level = 3

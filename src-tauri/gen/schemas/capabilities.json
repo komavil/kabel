@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Fenêtre principale : fonctions de base de Tauri, Bluetooth (plugin blec), ouverture de liens http(s) dans le navigateur (opener).","local":true,"windows":["main"],"permissions":["core:default","blec:default","opener:default"]}}

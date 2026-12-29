@@ -1,0 +1,1278 @@
+[
+ [
+  "(détectée)",
+  "(detected)"
+ ],
+ [
+  "(forcée)",
+  "(forced)"
+ ],
+ [
+  "1 à {max}",
+  "1 to {max}"
+ ],
+ [
+  "1 étiquette",
+  "1 label"
+ ],
+ [
+  "1re ligne = noms des champs",
+  "1st row = field names"
+ ],
+ [
+  "Actions",
+  "Actions"
+ ],
+ [
+  "Ajouter depuis l'onglet Étiquette, coller un CSV ou numéroter.",
+  "Add from the Label tab, paste a CSV or number."
+ ],
+ [
+  "Aller à Étiquette",
+  "Go to Label"
+ ],
+ [
+  "Aperçu",
+  "Preview"
+ ],
+ [
+  "Aperçu : {liste}",
+  "Preview: {liste}"
+ ],
+ [
+  "Aperçu de l'étiquette : {liste}",
+  "Label preview: {liste}"
+ ],
+ [
+  "Aperçu modifiable",
+  "Editable preview"
+ ],
+ [
+  "Aucun modèle personnel à exporter.",
+  "No personal template to export."
+ ],
+ [
+  "Avancé : forcer la tâche d'impression",
+  "Advanced: force the print task"
+ ],
+ [
+  "Batterie",
+  "Battery"
+ ],
+ [
+  "Blanc sur noir",
+  "White on black"
+ ],
+ [
+  "Bluetooth indisponible",
+  "Bluetooth unavailable"
+ ],
+ [
+  "Champs",
+  "Fields"
+ ],
+ [
+  "Champs absents = valeurs de la vue Étiquette.",
+  "Missing fields = values from the Label view."
+ ],
+ [
+  "Changer de langue recharge l'interface.",
+  "Changing the language reloads the interface."
+ ],
+ [
+  "Chaque impression réussie s'ajoute ici, avec une copie du modèle pour la réimprimer à l'identique.",
+  "Every successful print is added here, with a copy of the template to reprint it identically."
+ ],
+ [
+  "Chargement…",
+  "Loading…"
+ ],
+ [
+  "Colonnes :",
+  "Columns:"
+ ],
+ [
+  "Connecter l'imprimante",
+  "Connect the printer"
+ ],
+ [
+  "Connecter l'imprimante (indisponible)",
+  "Connect the printer (unavailable)"
+ ],
+ [
+  "Connectée",
+  "Connected"
+ ],
+ [
+  "Connexion…",
+  "Connecting…"
+ ],
+ [
+  "Copies (1 à 99)",
+  "Copies (1 to 99)"
+ ],
+ [
+  "Curseur sur un chiffre ou une lettre seule = incrémenter",
+  "Cursor on a number or a single letter = increment"
+ ],
+ [
+  "Date",
+  "Date"
+ ],
+ [
+  "Densité (noirceur)",
+  "Density (darkness)"
+ ],
+ [
+  "Drapeau B en miroir (flèches opposées)",
+  "Flag B mirrored (opposite arrows)"
+ ],
+ [
+  "Développer les plages",
+  "Expand ranges"
+ ],
+ [
+  "Effacer l'historique",
+  "Clear the history"
+ ],
+ [
+  "Effacer tout l'historique des impressions ? {n} impressions seront supprimées de cet appareil.",
+  "Clear the whole print history? {n} prints will be deleted from this device."
+ ],
+ [
+  "En cours",
+  "Current"
+ ],
+ [
+  "Exemple",
+  "Example"
+ ],
+ [
+  "Exporter {nom}",
+  "Export {nom}"
+ ],
+ [
+  "Face 2 en miroir",
+  "Face 2 mirrored"
+ ],
+ [
+  "Faces (face 2 = face 1 en miroir)",
+  "Faces (face 2 = face 1 mirrored)"
+ ],
+ [
+  "Fermer (Échap)",
+  "Close (Esc)"
+ ],
+ [
+  "Fermer sans enregistrer",
+  "Close without saving"
+ ],
+ [
+  "Fourni",
+  "Built-in"
+ ],
+ [
+  "Glisser pour déplacer · flèches : 0,25 mm · Maj + flèches : 1 mm",
+  "Drag to move · arrows: 0.25 mm · Shift + arrows: 1 mm"
+ ],
+ [
+  "Gras",
+  "Bold"
+ ],
+ [
+  "Historique local (500 dernières impressions), sur cet appareil seulement.",
+  "Local history (last 500 prints), on this device only."
+ ],
+ [
+  "Hors tête 12 mm (non imprimé)",
+  "Outside the 12 mm head (not printed)"
+ ],
+ [
+  "Impression",
+  "Printing"
+ ],
+ [
+  "Impression…",
+  "Printing…"
+ ],
+ [
+  "Imprimante",
+  "Printer"
+ ],
+ [
+  "Imprimante déconnectée.",
+  "Printer disconnected."
+ ],
+ [
+  "Imprimante {m} connectée, ouvrir les réglages",
+  "Printer {m} connected, open the settings"
+ ],
+ [
+  "Imprimer le lot ({n})",
+  "Print the batch ({n})"
+ ],
+ [
+  "Imprimer {n} étiquettes",
+  "Print {n} labels"
+ ],
+ [
+  "L'imprimante ne répond plus.",
+  "The printer no longer responds."
+ ],
+ [
+  "La queue n'est pas imprimable : élément ramené sur la face.",
+  "The tail cannot be printed: element moved back onto the face."
+ ],
+ [
+  "Les modifications de ce modèle seront perdues.",
+  "The changes to this template will be lost."
+ ],
+ [
+  "Libellé",
+  "Label"
+ ],
+ [
+  "Lignes (séparateur ; ou ,)",
+  "Rows (separator ; or ,)"
+ ],
+ [
+  "Modifications non enregistrées",
+  "Unsaved changes"
+ ],
+ [
+  "Modèle : {nom}",
+  "Template: {nom}"
+ ],
+ [
+  "Modèle « {nom} » supprimé.",
+  "Template “{nom}” deleted."
+ ],
+ [
+  "Navigation principale",
+  "Main navigation"
+ ],
+ [
+  "Nombre attendu.",
+  "Number expected."
+ ],
+ [
+  "Non connectée",
+  "Not connected"
+ ],
+ [
+  "Numérotation",
+  "Numbering"
+ ],
+ [
+  "N°",
+  "No."
+ ],
+ [
+  "Personnel",
+  "Personal"
+ ],
+ [
+  "Plages :",
+  "Ranges:"
+ ],
+ [
+  "Pli entre les faces",
+  "Fold between the faces"
+ ],
+ [
+  "Progression de l'impression",
+  "Print progress"
+ ],
+ [
+  "Propriétés",
+  "Properties"
+ ],
+ [
+  "Propriétés — {type}",
+  "Properties — {type}"
+ ],
+ [
+  "Queue (non imprimée)",
+  "Tail (not printed)"
+ ],
+ [
+  "Queue 35 × 7 mm (non imprimée)",
+  "35 × 7 mm tail (not printed)"
+ ],
+ [
+  "Queue : 35 × 7 mm, fixée par le format U11",
+  "Tail: 35 × 7 mm, set by the U11 format"
+ ],
+ [
+  "Queue en premier",
+  "Tail first"
+ ],
+ [
+  "Recherche des imprimantes… {n} trouvée(s)",
+  "Searching for printers… {n} found"
+ ],
+ [
+  "Remplacer le lot",
+  "Replace the batch"
+ ],
+ [
+  "Remplir les champs, vérifier l'aperçu, imprimer.",
+  "Fill in the fields, check the preview, print."
+ ],
+ [
+  "Retirer",
+  "Remove"
+ ],
+ [
+  "Seulement si la détection échoue.",
+  "Only if detection fails."
+ ],
+ [
+  "Sortie de l'imprimante → face 1, face 2, queue",
+  "Printer output → face 1, face 2, tail"
+ ],
+ [
+  "Sortie de l'imprimante → queue, face 1, face 2",
+  "Printer output → tail, face 1, face 2"
+ ],
+ [
+  "Source",
+  "Source"
+ ],
+ [
+  "Source du lot",
+  "Batch source"
+ ],
+ [
+  "Supprimer le modèle",
+  "Delete the template"
+ ],
+ [
+  "Supprimer le modèle {nom} ? Les impressions passées restent réimprimables depuis l'historique.",
+  "Delete the template {nom}? Past prints can still be reprinted from the history."
+ ],
+ [
+  "Supprimer {nom}",
+  "Delete {nom}"
+ ],
+ [
+  "Toucher un texte de l'aperçu pour aller à son champ",
+  "Tap a text in the preview to go to its field"
+ ],
+ [
+  "Tous les modèles",
+  "All templates"
+ ],
+ [
+  "Télécharger le PNG",
+  "Download the PNG"
+ ],
+ [
+  "U11 : 2 faces de 37 mm + queue 35 × 7 mm",
+  "U11: 2 faces of 37 mm + 35 × 7 mm tail"
+ ],
+ [
+  "U11 — câble drapeau 12,5 × 109 mm",
+  "U11 — cable flag 12.5 × 109 mm"
+ ],
+ [
+  "Une copie de moins",
+  "One copy fewer"
+ ],
+ [
+  "Une copie de plus",
+  "One copy more"
+ ],
+ [
+  "Une étiquette par ligne : CSV, lignes collées, plages ou numérotation.",
+  "One label per row: CSV, pasted lines, ranges or numbering."
+ ],
+ [
+  "Utilisé",
+  "In use"
+ ],
+ [
+  "Valeurs",
+  "Values"
+ ],
+ [
+  "Variable",
+  "Variable"
+ ],
+ [
+  "Web Bluetooth absent",
+  "No Web Bluetooth"
+ ],
+ [
+  "Web Bluetooth absent : utiliser Chrome ou Edge (Windows, Android), en HTTPS. Aperçu et PNG restent disponibles.",
+  "No Web Bluetooth: use Chrome or Edge (Windows, Android), over HTTPS. Preview and PNG remain available."
+ ],
+ [
+  "densité {d} · {imprimante}",
+  "density {d} · {imprimante}"
+ ],
+ [
+  "dernière utilisée · signal {s} dBm",
+  "last used · signal {s} dBm"
+ ],
+ [
+  "drapeau B en miroir",
+  "flag B mirrored"
+ ],
+ [
+  "drapeaux",
+  "flags"
+ ],
+ [
+  "drapeaux identiques",
+  "identical flags"
+ ],
+ [
+  "ex. {x}",
+  "e.g. {x}"
+ ],
+ [
+  "face 2 en miroir",
+  "face 2 mirrored"
+ ],
+ [
+  "faces",
+  "faces"
+ ],
+ [
+  "sans miroir",
+  "no mirror"
+ ],
+ [
+  "fixée par le format U11",
+  "set by the U11 format"
+ ],
+ [
+  "kabel — accueil",
+  "kabel — home"
+ ],
+ [
+  "libellé et exemple d'aperçu",
+  "label and preview example"
+ ],
+ [
+  "queue 35 × 7 mm · non imprimée",
+  "35 × 7 mm tail · not printed"
+ ],
+ [
+  "queue en dernier",
+  "tail last"
+ ],
+ [
+  "queue en premier",
+  "tail first"
+ ],
+ [
+  "signal {s} dBm",
+  "signal {s} dBm"
+ ],
+ [
+  "vers la droite",
+  "to the right"
+ ],
+ [
+  "vers la gauche",
+  "to the left"
+ ],
+ [
+  "vide = auto",
+  "empty = auto"
+ ],
+ [
+  "x (mm)",
+  "x (mm)"
+ ],
+ [
+  "y (mm)",
+  "y (mm)"
+ ],
+ [
+  "zone enroulée",
+  "wrap area"
+ ],
+ [
+  "zone enroulée {n} mm",
+  "wrap area {n} mm"
+ ],
+ [
+  "{min} à {max} pour la {modele}, défaut {d}.",
+  "{min} to {max} for the {modele}, default {d}."
+ ],
+ [
+  "{m} · densité {d}",
+  "{m} · density {d}"
+ ],
+ [
+  "{n} = numéro, {n:3} = sur 3 chiffres (001, 002…)",
+  "{n} = number, {n:3} = 3 digits (001, 002…)"
+ ],
+ [
+  "{n} modèle(s) illisible(s) ignoré(s).",
+  "{n} unreadable template(s) skipped."
+ ],
+ [
+  "{n} modèles · {f} fournis, {p} personnel(s)",
+  "{n} templates · {f} built-in, {p} personal"
+ ],
+ [
+  "{n} étiquettes",
+  "{n} labels"
+ ],
+ [
+  "{n} étiquettes dans le lot",
+  "{n} labels in the batch"
+ ],
+ [
+  "{n} étiquettes · aperçu des {max} premières au plus",
+  "{n} labels · preview of the first {max} at most"
+ ],
+ [
+  "{t} (non prise en charge)",
+  "{t} (not supported)"
+ ],
+ [
+  "· impression {d}/{t}",
+  "· printing {d}/{t}"
+ ],
+ [
+  "Éditeur de modèle",
+  "Template editor"
+ ],
+ [
+  "Élément sélectionné",
+  "Selected element"
+ ],
+ [
+  "Éléments",
+  "Elements"
+ ],
+ [
+  "Éléments du modèle",
+  "Template elements"
+ ],
+ [
+  "État",
+  "Status"
+ ],
+ [
+  "Étiquettes",
+  "Labels"
+ ],
+ [
+  "Étiquettes serveurs et câbles",
+  "Server and cable labels"
+ ],
+ [
+  "étiquette",
+  "label"
+ ],
+ [
+  "Vers le haut ↑",
+  "Up ↑"
+ ],
+ [
+  "Vers le bas ↓",
+  "Down ↓"
+ ],
+ [
+  "vers le haut",
+  "up"
+ ],
+ [
+  "vers le bas",
+  "down"
+ ],
+ [
+  "Groupe d'alignement",
+  "Alignment group"
+ ],
+ [
+  "Même groupe = même taille de texte",
+  "Same group = same text size"
+ ],
+ [
+  "1 copie",
+  "1 copy"
+ ],
+ [
+  "{n} copies",
+  "{n} copies"
+ ],
+ [
+  "Rechercher automatiquement les mises à jour toutes les 24 h ? kabel contactera GitHub (github.com), sans rien envoyer de vos données.",
+  "Check for updates automatically every 24 h? kabel will contact GitHub (github.com) without sending any of your data."
+ ],
+ [
+  "Non",
+  "No"
+ ],
+ [
+  "Oui",
+  "Yes"
+ ],
+ [
+  "Recherche automatique désactivée. Dernière recherche : {d}.",
+  "Automatic check turned off. Last check: {d}."
+ ],
+ [
+  "Recherche automatique toutes les 24 h",
+  "Automatic check every 24 h"
+ ],
+ [
+  "Confidentialité",
+  "Privacy"
+ ],
+ [
+  "Ce programme ne transmet aucune information à d'autres systèmes en réseau, sauf demande expresse de l'utilisateur ou de la personne qui l'installe ou l'utilise.",
+  "This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it."
+ ],
+ [
+  "Face",
+  "Face"
+ ],
+ [
+  "Les deux faces",
+  "Both faces"
+ ],
+ [
+  "Face 1 seulement",
+  "Face 1 only"
+ ],
+ [
+  "Face 2 seulement",
+  "Face 2 only"
+ ],
+ [
+  "Auteurs",
+  "Authors"
+ ],
+ [
+  "Gregory Roche et Claude Code",
+  "Gregory Roche and Claude Code"
+ ],
+ [
+  "Code source",
+  "Source code"
+ ],
+ [
+  "Ports et flux réseau",
+  "Ports and network flows"
+ ],
+ [
+  "Ports TCP / UDP, Bluetooth et schémas de déploiement : ce que kabel ouvre et contacte.",
+  "TCP / UDP ports, Bluetooth and deployment diagrams: what kabel opens and contacts."
+ ],
+ [
+  "Voir les ports",
+  "Show ports"
+ ],
+ [
+  "Thème de l'interface",
+  "Interface theme"
+ ],
+ [
+  "Auto",
+  "Auto"
+ ],
+ [
+  "Suit le thème du système",
+  "Follows the system theme"
+ ],
+ [
+  "Clair",
+  "Light"
+ ],
+ [
+  "Fond clair",
+  "Light background"
+ ],
+ [
+  "Sombre",
+  "Dark"
+ ],
+ [
+  "Fond sombre",
+  "Dark background"
+ ],
+ [
+  "Mémorisé sur cet appareil. L'étiquette reste noir sur blanc, comme imprimée.",
+  "Saved on this device. The label stays black on white, as printed."
+ ],
+ [
+  "Actualiser la liste",
+  "Refresh list"
+ ],
+ [
+  "Android : dossier de l'appli sur l'appareil (Android/data/…/files/Documents), copiable par câble USB ; effacé si l'appli est désinstallée. Partages réseau non pris en charge.",
+  "Android: the app's folder on the device (Android/data/…/files/Documents), can be copied over USB; erased if the app is uninstalled. Network shares not supported."
+ ],
+ [
+  "Application",
+  "Application"
+ ],
+ [
+  "Au moins {n} caractères. Sans elle, la sauvegarde est illisible : notez-la ailleurs.",
+  "At least {n} characters. Without it the backup cannot be read: write it down somewhere else."
+ ],
+ [
+  "Aucune sauvegarde dans la destination.",
+  "No backup in the destination."
+ ],
+ [
+  "Choisir",
+  "Choose"
+ ],
+ [
+  "Choisir un fichier .kbak…",
+  "Choose a .kbak file…"
+ ],
+ [
+  "Confirmer la phrase de passe",
+  "Confirm the passphrase"
+ ],
+ [
+  "Créée le",
+  "Created"
+ ],
+ [
+  "Dernier fichier",
+  "Last file"
+ ],
+ [
+  "Dernier échec",
+  "Last failure"
+ ],
+ [
+  "Dernière réussite",
+  "Last success"
+ ],
+ [
+  "Destination inutilisable : {e}",
+  "Destination unusable: {e}"
+ ],
+ [
+  "Dossier de destination",
+  "Destination folder"
+ ],
+ [
+  "Dossier local ou partage monté (SMB / CIFS, NFS), par ex. /mnt/nas/kabel.",
+  "Local folder or mounted share (SMB / CIFS, NFS), e.g. /mnt/nas/kabel."
+ ],
+ [
+  "Dossier local, lecteur réseau ou chemin UNC d'un partage SMB, par ex. \\\\nas\\sauvegardes\\kabel (droits d'écriture du compte Windows).",
+  "Local folder, network drive or UNC path of an SMB share, e.g. \\\\nas\\backups\\kabel (write access for the Windows account)."
+ ],
+ [
+  "Enregistrer la phrase de passe",
+  "Save passphrase"
+ ],
+ [
+  "Enregistrer les réglages",
+  "Save settings"
+ ],
+ [
+  "Exporter une sauvegarde",
+  "Export a backup"
+ ],
+ [
+  "Fichier .kbak chiffré avec tout l'état de kabel (modèles, historique, réglages, lot en cours), différent de l'export des modèles.",
+  "Encrypted .kbak file with the whole kabel state (templates, history, settings, current batch), different from the template export."
+ ],
+ [
+  "Fichier choisi :",
+  "Selected file:"
+ ],
+ [
+  "Gardée sur ce poste, chiffrée (DPAPI du compte sous Windows, clé locale privée ailleurs), jamais réaffichée. Elle chiffre les sauvegardes planifiées et celles faites avec « Sauvegarder maintenant ».",
+  "Kept on this computer, encrypted (Windows account DPAPI on Windows, private local key elsewhere), never shown again. It encrypts scheduled backups and those made with “Back up now”."
+ ],
+ [
+  "Impressions (historique)",
+  "Prints (history)"
+ ],
+ [
+  "Intégrité",
+  "Integrity"
+ ],
+ [
+  "La phrase de passe doit faire au moins {n} caractères.",
+  "The passphrase must be at least {n} characters long."
+ ],
+ [
+  "La sauvegarde de l'application est un fichier .kbak chiffré (AES-256-GCM, phrase de passe) qui contient tout l'état de kabel : modèles personnels, historique des impressions, réglages et valeurs saisies, préférences (langue, thème, mises à jour, dernière imprimante), lot en cours et, dans l'appli installée, les réglages de la sauvegarde planifiée. Ce n'est pas l'export des modèles (fichier JSON de configuration, dans Modèles) : la sauvegarde remet kabel exactement dans son état.",
+  "The application backup is an encrypted .kbak file (AES-256-GCM, passphrase) holding the whole kabel state: personal templates, print history, settings and entered values, preferences (language, theme, updates, last printer), current batch and, in the installed app, the scheduled backup settings. It is not the template export (JSON configuration file, in Templates): the backup puts kabel back exactly as it was."
+ ],
+ [
+  "Les deux phrases de passe sont différentes.",
+  "The two passphrases differ."
+ ],
+ [
+  "Les plus anciennes sauvegardes de ce poste sont supprimées au-delà (défaut 14, 1 à 365). Les autres fichiers du dossier ne sont jamais touchés.",
+  "Older backups of this computer are deleted beyond this number (default 14, 1 to 365). Other files in the folder are never touched."
+ ],
+ [
+  "Lot en cours",
+  "Current batch"
+ ],
+ [
+  "Modèles personnels",
+  "Personal templates"
+ ],
+ [
+  "Oublier la phrase de passe",
+  "Forget the passphrase"
+ ],
+ [
+  "Ouvrir la sauvegarde",
+  "Open backup"
+ ],
+ [
+  "Phrase de passe",
+  "Passphrase"
+ ],
+ [
+  "Phrase de passe de cette sauvegarde",
+  "Passphrase of this backup"
+ ],
+ [
+  "Phrase de passe des sauvegardes",
+  "Backup passphrase"
+ ],
+ [
+  "Phrase de passe enregistrée (chiffrée sur ce poste).",
+  "Passphrase saved (encrypted on this computer)."
+ ],
+ [
+  "Phrase de passe oubliée : plus de sauvegarde planifiée.",
+  "Passphrase forgotten: no more scheduled backups."
+ ],
+ [
+  "Poste",
+  "Computer"
+ ],
+ [
+  "Préférences locales (langue, thème…)",
+  "Local preferences (language, theme…)"
+ ],
+ [
+  "Restauration annulée : la sauvegarde préalable de l'état courant a échoué ({e}).",
+  "Restore cancelled: the prior backup of the current state failed ({e})."
+ ],
+ [
+  "Restauration impossible : {e}",
+  "Restore failed: {e}"
+ ],
+ [
+  "Restaurer cette sauvegarde",
+  "Restore this backup"
+ ],
+ [
+  "Restaurer remplace toutes les données de kabel dans ce navigateur par celles de la sauvegarde. L'état courant est d'abord téléchargé (même phrase de passe), puis l'interface se recharge.",
+  "Restoring replaces all kabel data in this browser with the backup's. The current state is downloaded first (same passphrase), then the interface reloads."
+ ],
+ [
+  "Restaurer remplace toutes les données de kabel sur ce poste par celles de la sauvegarde. L'état courant est d'abord sauvegardé dans la destination, puis kabel redémarre son interface.",
+  "Restoring replaces all kabel data on this computer with the backup's. The current state is first backed up to the destination, then kabel restarts its interface."
+ ],
+ [
+  "Restaurer une sauvegarde",
+  "Restore a backup"
+ ],
+ [
+  "Retour à À propos",
+  "Back to About"
+ ],
+ [
+  "Réglages de la sauvegarde enregistrés.",
+  "Backup settings saved."
+ ],
+ [
+  "Réglages de la sauvegarde planifiée",
+  "Scheduled backup settings"
+ ],
+ [
+  "Réglages et valeurs saisies",
+  "Settings and entered values"
+ ],
+ [
+  "Saisissez la phrase de passe de cette sauvegarde.",
+  "Enter the passphrase of this backup."
+ ],
+ [
+  "Sauvegarde complète téléchargée et restauration (version web).",
+  "Full backup downloaded, and restore (web version)."
+ ],
+ [
+  "Sauvegarde complète, planifiée vers un dossier ou un partage réseau, et restauration.",
+  "Full backup, scheduled to a folder or a network share, and restore."
+ ],
+ [
+  "Sauvegarde de l'application",
+  "Application backup"
+ ],
+ [
+  "Sauvegarde impossible : {e}",
+  "Backup failed: {e}"
+ ],
+ [
+  "Sauvegarde planifiée",
+  "Scheduled backup"
+ ],
+ [
+  "Sauvegarde planifiée impossible : {e}",
+  "Scheduled backup failed: {e}"
+ ],
+ [
+  "Sauvegarde « {f} » téléchargée.",
+  "Backup “{f}” downloaded."
+ ],
+ [
+  "Sauvegarde écrite : {f}",
+  "Backup written: {f}"
+ ],
+ [
+  "Sauvegarder maintenant",
+  "Back up now"
+ ],
+ [
+  "Sauvegarder toutes les 24 h tant que kabel est ouvert",
+  "Back up every 24 h while kabel is open"
+ ],
+ [
+  "Sauvegarder à chaque démarrage de kabel",
+  "Back up each time kabel starts"
+ ],
+ [
+  "Sauvegardes gardées (rétention)",
+  "Backups kept (retention)"
+ ],
+ [
+  "Taille",
+  "Size"
+ ],
+ [
+  "Tester la destination",
+  "Test destination"
+ ],
+ [
+  "Télécharger la sauvegarde (.kbak)",
+  "Download the backup (.kbak)"
+ ],
+ [
+  "Version web : pas de sauvegarde planifiée, le navigateur ne peut pas écrire dans un dossier en tâche de fond. Copiez le fichier téléchargé sur votre NAS, ou utilisez l'appli installée (Windows, Android) pour une sauvegarde régulière vers un dossier ou un partage réseau.",
+  "Web version: no scheduled backup, the browser cannot write to a folder in the background. Copy the downloaded file to your NAS, or use the installed app (Windows, Android) for regular backups to a folder or a network share."
+ ],
+ [
+  "Vide = {d}",
+  "Empty = {d}"
+ ],
+ [
+  "Vérifier et afficher le contenu",
+  "Check and show contents"
+ ],
+ [
+  "aucune : pas de sauvegarde planifiée",
+  "none: no scheduled backup"
+ ],
+ [
+  "en-tête illisible",
+  "unreadable header"
+ ],
+ [
+  "enregistrée, chiffrée sur ce poste",
+  "saved, encrypted on this computer"
+ ],
+ [
+  "jamais",
+  "never"
+ ],
+ [
+  "non",
+  "no"
+ ],
+ [
+  "oui",
+  "yes"
+ ],
+ [
+  "{n} Ko",
+  "{n} KB"
+ ],
+ [
+  "{n} Mo",
+  "{n} MB"
+ ],
+ [
+  "{n} ligne(s)",
+  "{n} row(s)"
+ ],
+ [
+  "{n} octets",
+  "{n} bytes"
+ ],
+ [
+  "{n} élément(s) vérifiés (SHA-256), {s}",
+  "{n} item(s) verified (SHA-256), {s}"
+ ],
+ [
+  "Écriture, relecture et suppression réussies dans {d}",
+  "Write, read back and delete succeeded in {d}"
+ ],
+ [
+  "État courant sauvegardé avant restauration : {f}",
+  "Current state backed up before restore: {f}"
+ ],
+ [
+  "Marques",
+  "Trademarks"
+ ],
+ [
+  "Les noms et logos cités (page Ports) sont des marques de leurs propriétaires respectifs ; logos Simple Icons, CC0.",
+  "Names and logos shown (Ports page) are trademarks of their respective owners; logos from Simple Icons, CC0."
+ ],
+ [
+  "Application web : le serveur fournit la nouvelle version, préparée hors ligne par le navigateur ; « Recharger » l'affiche. Modèles, historique et réglages sont gardés.",
+  "Web app: the server provides the new version and the browser caches it for offline use; “Reload” shows it. Templates, history and settings are kept."
+ ],
+ [
+  "Avancement",
+  "Progress"
+ ],
+ [
+  "Avancement du téléchargement",
+  "Download progress"
+ ],
+ [
+  "Dernière recherche",
+  "Last check"
+ ],
+ [
+  "Dernière version",
+  "Latest version"
+ ],
+ [
+  "Fichier : {f} ({s} Mo) ; empreinte SHA-256 comparée à {sums} avant installation.",
+  "File: {f} ({s} MB); SHA-256 checked against {sums} before installing."
+ ],
+ [
+  "Installation",
+  "Installed as"
+ ],
+ [
+  "L'APK est téléchargé et son empreinte SHA-256 comparée à SHA256SUMS de la même version, puis l'installateur d'Android s'ouvre : confirmez l'installation. Modèles, historique et réglages sont gardés.",
+  "The APK is downloaded and its SHA-256 compared with SHA256SUMS of the same version, then the Android installer opens: confirm the installation. Templates, history and settings are kept."
+ ],
+ [
+  "L'installateur d'Android est ouvert : confirmez l'installation de la nouvelle version.",
+  "The Android installer is open: confirm the installation of the new version."
+ ],
+ [
+  "L'installateur est téléchargé, sa signature et son empreinte SHA-256 (SHA256SUMS de la même version) sont vérifiées, puis il s'installe sans fenêtre. Modèles, historique et réglages sont gardés.",
+  "The installer is downloaded, its signature and SHA-256 (SHA256SUMS of the same version) are checked, then it installs without a window. Templates, history and settings are kept."
+ ],
+ [
+  "Le fichier de cette version ou son SHA256SUMS manque dans la release : installation automatique impossible, ouvrez la page de la version.",
+  "This version's file or its SHA256SUMS is missing from the release: automatic installation is not possible, open the release page."
+ ],
+ [
+  "Les notes de chaque version sont publiées sur la page des versions de kabel sur GitHub.",
+  "Release notes for each version are on the kabel releases page on GitHub."
+ ],
+ [
+  "Mise à jour",
+  "Updates"
+ ],
+ [
+  "Notes de version",
+  "Release notes"
+ ],
+ [
+  "Notes de version de kabel {v}",
+  "kabel {v} release notes"
+ ],
+ [
+  "Ouvrir la page de la version",
+  "Open the release page"
+ ],
+ [
+  "Ouvrir la section Mise à jour",
+  "Open the Updates section"
+ ],
+ [
+  "Page de la version sur GitHub",
+  "Release page on GitHub"
+ ],
+ [
+  "Pas de notes pour cette version : voir la page de la version.",
+  "No notes for this version: see the release page."
+ ],
+ [
+  "Recharger",
+  "Reload"
+ ],
+ [
+  "Recherche automatique",
+  "Automatic check"
+ ],
+ [
+  "Rechercher automatiquement au démarrage puis toutes les 24 h",
+  "Check automatically at startup and every 24 hours"
+ ],
+ [
+  "Sans cet interrupteur, kabel ne cherche une nouvelle version que sur « Rechercher maintenant ». La version web interroge seulement son propre serveur.",
+  "Without this switch, kabel only looks for a new version on “Check now”. The web app only queries its own server."
+ ],
+ [
+  "Sans cet interrupteur, kabel ne contacte GitHub que sur « Rechercher maintenant ». Seuls api.github.com (recherche), github.com et l'hôte des fichiers de GitHub (téléchargement) sont contactés ; aucune donnée n'est envoyée.",
+  "Without this switch, kabel only contacts GitHub on “Check now”. Only api.github.com (check), github.com and GitHub's file host (download) are contacted; no data is sent."
+ ],
+ [
+  "Téléchargement…",
+  "Downloading…"
+ ],
+ [
+  "Télécharger et installer",
+  "Download and install"
+ ],
+ [
+  "Version installée",
+  "Installed version"
+ ],
+ [
+  "Version installée, dernière version publiée, notes de version et installation au clic.",
+  "Installed version, latest published version, release notes and one-click installation."
+ ],
+ [
+  "Version portable : téléchargez le zip sur la page de la version et dépliez-le par-dessus le dossier kabel ; le dossier kabel-data (modèles, historique, réglages) est gardé.",
+  "Portable version: download the zip from the release page and unpack it over the kabel folder; the kabel-data folder (templates, history, settings) is kept."
+ ],
+ [
+  "Voir la mise à jour",
+  "View the update"
+ ],
+ [
+  "Vérification SHA-256…",
+  "Checking SHA-256…"
+ ],
+ [
+  "fournie par le serveur de l'application web",
+  "provided by the web app server"
+ ],
+ [
+  "inconnue : « Rechercher maintenant »",
+  "unknown (use “Check now”)"
+ ],
+ [
+  "kabel {v} est à jour.",
+  "kabel {v} is up to date."
+ ],
+ [
+  "nouvelle version prête (« Recharger »)",
+  "new version ready (“Reload”)"
+ ],
+ [
+  "{v} (publiée le {d})",
+  "{v} (released {d})"
+ ],
+ [
+  "« Rechercher maintenant » affiche ici les notes de la dernière version.",
+  "“Check now” shows the notes of the latest version here."
+ ],
+ [
+  "Échec : {e}",
+  "Failed: {e}"
+ ],
+ [
+  "Application web (PWA)",
+  "Web app (PWA)"
+ ],
+ [
+  "Windows, installée (installateur)",
+  "Windows, installed (installer)"
+ ],
+ [
+  "Windows, portable (.zip)",
+  "Windows, portable (.zip)"
+ ],
+ [
+  "Android (APK)",
+  "Android (APK)"
+ ],
+ [
+  "{f} absent de SHA256SUMS : installation refusée.",
+  "{f} missing from SHA256SUMS: installation refused."
+ ],
+ [
+  "Empreinte SHA-256 différente ({got} au lieu de {want}) : fichier supprimé.",
+  "SHA-256 mismatch ({got} instead of {want}): file deleted."
+ ],
+ [
+  "Android : {e}",
+  "Android: {e}"
+ ],
+ [
+  "Autorisez kabel à installer des applications (réglage ouvert), puis touchez de nouveau « Télécharger et installer ».",
+  "Allow kabel to install apps (setting opened), then tap “Download and install” again."
+ ],
+ [
+  "Installateur : {e}",
+  "Installer: {e}"
+ ],
+ [
+  "Installation non prise en charge sur ce système.",
+  "Installation not supported on this system."
+ ],
+ [
+  "Mise à jour : {e}",
+  "Update: {e}"
+ ],
+ [
+  "Numéro de version refusé : {v}",
+  "Version number refused: {v}"
+ ],
+ [
+  "Réseau : {e}",
+  "Network: {e}"
+ ],
+ [
+  "SHA256SUMS trop gros : installation refusée.",
+  "SHA256SUMS too large: installation refused."
+ ],
+ [
+  "SHA256SUMS absent de la release (HTTP {c}) : installation refusée.",
+  "SHA256SUMS missing from the release (HTTP {c}): installation refused."
+ ],
+ [
+  "Téléchargement ou signature refusés : {e}",
+  "Download or signature refused: {e}"
+ ],
+ [
+  "Version portable : téléchargez le zip depuis la page de la version.",
+  "Portable version: download the zip from the release page."
+ ],
+ [
+  "latest.json ne propose pas de version plus récente.",
+  "latest.json offers no newer version."
+ ],
+ [
+  "latest.json propose la version {a} au lieu de {v} : réessayez plus tard.",
+  "latest.json offers version {a} instead of {v}: try again later."
+ ],
+ [
+  "Versions de kabel sur GitHub",
+  "kabel releases on GitHub"
+ ],
+ [
+  "kabel se ferme pendant l'installation puis redémarre dans la nouvelle version.",
+  "kabel closes during the installation, then restarts in the new version."
+ ],
+ [
+  " (nouvel onglet)",
+  " (opens in a new tab)"
+ ]
+]

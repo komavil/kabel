@@ -1,0 +1,66 @@
+[
+ [
+  "U11 — câble drapeau 12,5 × 109 mm (37 + 37 + queue 35)",
+  "U11 — cable flag 12.5 × 109 mm (37 + 37 + 35 tail)"
+ ],
+ [
+  "Ancien câble drapeau 12,5 × 109 mm (A | zone enroulée | B)",
+  "Legacy cable flag 12.5 × 109 mm (A | wrap area | B)"
+ ],
+ [
+  "U11, 12,5 × 109 : face 1 | face 2 | queue de 35 mm non imprimée, enroulée autour du câble ; les deux faces se collent dos à dos. Une extrémité par face, en gros : face 1 = ici (équipement + port, flèche vers le haut), face 2 = l'autre extrémité (flèche vers le bas) ; flèche côté câble.",
+  "U11, 12.5 × 109: face 1 | face 2 | unprinted 35 mm tail, wrapped around the cable; both faces stick back to back. One end per face, in large type: face 1 = this end (device + port, up arrow), face 2 = the other end (down arrow); arrow on the cable side."
+ ],
+ [
+  "Étiquette U11 : la queue ne s'imprime pas, élément « {id} » de la zone enroulée ignoré.",
+  "U11 label: the tail is not printed, wrap-area element \"{id}\" ignored."
+ ],
+ [
+  " Queue en premier (image retournée de 180°)",
+  " Tail first (image rotated 180°)"
+ ],
+ [
+  "Code128 : caractère non pris en charge.",
+  "Code128: unsupported character."
+ ],
+ [
+  "Archive de sauvegarde illisible : {d}",
+  "Unreadable backup archive: {d}"
+ ],
+ [
+  "Ce fichier n'est pas une sauvegarde kabel (.kbak).",
+  "This file is not a kabel backup (.kbak)."
+ ],
+ [
+  "Déchiffrement impossible : phrase de passe fausse ou fichier altéré.",
+  "Cannot decrypt: wrong passphrase or tampered file."
+ ],
+ [
+  "Empreinte SHA-256 de l'archive différente de l'en-tête : fichier altéré.",
+  "Archive SHA-256 differs from the header: tampered file."
+ ],
+ [
+  "En-tête de sauvegarde invalide : {d}",
+  "Invalid backup header: {d}"
+ ],
+ [
+  "Fichier de sauvegarde trop gros.",
+  "Backup file too large."
+ ],
+ [
+  "La phrase de passe est vide.",
+  "The passphrase is empty."
+ ],
+ [
+  "Sauvegarde de l'application « {found} », pas de « {expected} ».",
+  "Backup of the “{found}” application, not “{expected}”."
+ ],
+ [
+  "Sauvegarde faite par la version {found}, plus récente que la version installée ({installed}) : mettez kabel à jour d'abord.",
+  "Backup made by version {found}, newer than the installed version ({installed}): update kabel first."
+ ],
+ [
+  "Élément « {p} » altéré (empreinte SHA-256 différente du manifeste).",
+  "Item “{p}” tampered (SHA-256 differs from the manifest)."
+ ]
+]

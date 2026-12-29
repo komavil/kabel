@@ -1,0 +1,64 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "kabel",
+  "version": "0.0.1-alpha",
+  "identifier": "io.github.gregoryrochevirt.kabel",
+  "build": {
+    "frontendDist": "../build",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "bash scripts/dev-web.sh",
+    "beforeBuildCommand": "bash scripts/build-web.sh"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' ipc: http://ipc.localhost https://api.github.com; object-src 'none'; base-uri 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "publisher": "Gregory Roche",
+    "copyright": "Copyright © 2026 Gregory Roche et Claude Code — AGPL-3.0-or-later",
+    "category": "Utility",
+    "shortDescription": "Étiquettes serveurs et câbles pour Niimbot D110",
+    "longDescription": "Créer et imprimer en Bluetooth des étiquettes serveurs et câbles réseau sur une Niimbot D110, avec modèles.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico",
+      "icons/icon.png"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "French"
+        ],
+        "displayLanguageSelector": false
+      }
+    },
+    "android": {
+      "minSdkVersion": 26,
+      "versionCode": 2003000
+    },
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDlEQ0E0NzYxREJGRTkyREUKUldUZWt2N2JZVWZLbllGN3I3SmV4WTh5aVpSK2tIb3FMQVluQ21nSm1pTGZLdE5VV2NSRGFRMFgK",
+      "endpoints": [
+        "https://github.com/komavil/kabel/releases/latest/download/latest.json"
+      ],
+      "windows": {
+        "installMode": "quiet"
+      }
+    }
+  }
+}

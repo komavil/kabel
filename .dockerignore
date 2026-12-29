@@ -1,0 +1,9 @@
+node_modules
+dist
+build
+target
+.git
+.local
+*.zip
+src-tauri
+docs

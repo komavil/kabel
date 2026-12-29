@@ -1,0 +1,35 @@
+# kabel — espace de travail Rust : cœur métier (core/) et interface Leptos/WASM (app/).
+# src-tauri/ (application Windows / Android) reste un projet Cargo séparé, construit par la CLI Tauri.
+[workspace]
+members = ["core", "app"]
+exclude = ["src-tauri"]
+resolver = "2"
+
+[workspace.package]
+version = "0.0.1-alpha"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+
+# Binaire WASM léger : optimisation taille, LTO.
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# scrypt (N = 2^15) et AES-GCM en debug : sans optimisation, une sauvegarde de test prendrait plusieurs secondes.
+[profile.dev.package.scrypt]
+opt-level = 3
+[profile.dev.package.salsa20]
+opt-level = 3
+[profile.dev.package.sha2]
+opt-level = 3
+[profile.dev.package.pbkdf2]
+opt-level = 3
+[profile.dev.package.aes]
+opt-level = 3
+[profile.dev.package.aes-gcm]
+opt-level = 3
+[profile.dev.package.ruzstd]
+opt-level = 3
