@@ -37,7 +37,7 @@ No account, no server: your data stays on your device.
 
 | | |
 |---|---|
-| ![Series of labels](docs/screenshots/batch-fr-dark.png) | ![Template editor](docs/screenshots/editor-u11-fr-dark.png) |
+| ![Series of labels](docs/screenshots/batch-en-dark.png) | ![Template editor](docs/screenshots/editor-u11-en-dark.png) |
 
 ## Documentation
 
