@@ -65,7 +65,8 @@ fn chaque_chaine_a_une_entree_anglaise() {
 
 #[test]
 fn memes_parametres() {
-    let bad: Vec<_> = dictionary().iter().filter(|(fr, en)| params(fr) != params(en)).collect();
+    // « {{champ}} » n'est pas un paramètre mais l'exemple montré à l'utilisateur : traduit en « {{field}} »
+    let bad: Vec<_> = dictionary().iter().filter(|(fr, en)| params(&fr.replace("{{champ}}", "{{field}}")) != params(en)).collect();
     assert!(bad.is_empty(), "{bad:#?}");
 }
 
