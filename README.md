@@ -20,7 +20,7 @@ kabel is a small app for **Windows** and **Android** to design and print labels 
 panels, PDUs and network cables (including **Niimbot U11 cable flags**) on a **Niimbot D110** label printer, with
 templates. Interface in **English or French**. No account, no server, no data leaves your device.
 
-**Current version: 0.0.1-alpha**, the first public alpha: expect rough edges and keep a backup of your templates.
+**Current version: 0.0.2-alpha**, an early alpha: expect rough edges and keep a backup of your templates.
 
 kabel is written entirely in **Rust**: the business logic (`kabel-core`) and the interface (Leptos,
 compiled to WebAssembly) are the same code in every form:

@@ -6,7 +6,7 @@
 //! Octets, dans l'ordre :
 //! 1. `KBAK1\n` (magique, 6 octets) ;
 //! 2. en-tête JSON lisible sur **une ligne** terminée par `\n` :
-//!    `{"format":1,"app":…,"version":…,"created":…,"host":…,"sha256":"<hex de l'archive tar.zst en clair>",
+//!    `{"format":1,"generation":1,"app":…,"version":…,"created":…,"host":…,"sha256":"<hex de l'archive tar.zst en clair>",
 //!    "kdf":{"name":"scrypt","log_n":15,"r":8,"p":1,"salt":"<base64 16 octets>"},
 //!    "cipher":{"name":"AES-256-GCM","nonce":"<base64 12 octets>"}}` ;
 //! 3. le reste : l'archive **tar + zstd** chiffrée en AES-256-GCM (étiquette de 16 octets en fin), clé =
@@ -64,10 +64,17 @@ pub struct Cipher {
     pub nonce: String,
 }
 
+/// Génération des numéros de version, écrite dans l'en-tête. Les numéros sont repartis de 0.0.1-alpha : un fichier sans
+/// ce champ (génération 0) vient d'une version d'avant et se restaure quel que soit son numéro.
+pub const GENERATION: u32 = 1;
+
 /// En-tête lisible (ligne 2 du fichier). Ordre des champs = ordre de la norme.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Header {
     pub format: u32,
+    /// Génération de la numérotation ([`GENERATION`]) ; absente = 0.
+    #[serde(default)]
+    pub generation: u32,
     pub app: String,
     pub version: String,
     pub created: String,
@@ -357,6 +364,7 @@ pub fn create(meta: &Meta, passphrase: &str, entries: &[Entry], salt: [u8; 16], 
     let zst = ruzstd::encoding::compress_to_vec(&tar[..], ruzstd::encoding::CompressionLevel::Fastest);
     let header = Header {
         format: 1,
+        generation: GENERATION,
         app: meta.app.clone(),
         version: meta.version.clone(),
         created: meta.created.clone(),
@@ -432,8 +440,11 @@ pub fn open(bytes: &[u8], passphrase: &str, app: &str, installed: &str) -> Resul
     if header.app != app {
         return Err(Error::WrongApp { found: header.app, expected: app.to_string() });
     }
+    if header.generation > GENERATION {
+        return Err(Error::BadHeader(format!("generation {}", header.generation)));
+    }
     match compare_versions(&header.version, installed) {
-        Some(Ordering::Greater) => return Err(Error::TooNew { found: header.version, installed: installed.to_string() }),
+        Some(Ordering::Greater) if header.generation == GENERATION => return Err(Error::TooNew { found: header.version, installed: installed.to_string() }),
         Some(_) => {}
         None => return Err(Error::BadHeader(format!("version {}", header.version))),
     }

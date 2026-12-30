@@ -1,6 +1,6 @@
 {
   "name": "kabel",
-  "version": "0.0.1-alpha",
+  "version": "0.0.2-alpha",
   "private": true,
   "description": "kabel — étiquettes serveurs et câbles réseau pour Niimbot D110 (interface Rust/WebAssembly : PWA Web Bluetooth + appli Windows / Android Tauri)",
   "license": "AGPL-3.0-or-later",

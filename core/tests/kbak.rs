@@ -28,7 +28,7 @@ fn sample() -> Vec<u8> {
 #[test]
 fn aller_retour_etat_identique() {
     let f = sample();
-    assert!(f.starts_with(b"KBAK1\n{\"format\":1,\"app\":\"kabel\",\"version\":\"2.2.0\""));
+    assert!(f.starts_with(b"KBAK1\n{\"format\":1,\"generation\":1,\"app\":\"kabel\",\"version\":\"2.2.0\""));
     let line_end = 6 + f[6..].iter().position(|&b| b == b'\n').unwrap();
     let line = std::str::from_utf8(&f[6..line_end]).unwrap();
     assert!(line.contains(r#""kdf":{"name":"scrypt","log_n":15,"r":8,"p":1,"salt":""#), "{line}");
@@ -162,4 +162,27 @@ fn fichier_lisible_par_tar_et_zstd_standard() {
     assert!(st.success());
     assert_eq!(std::fs::read(dir.join("data/localstorage.json")).unwrap(), entries()[2].data);
     std::fs::remove_dir_all(&dir).unwrap();
+}
+
+/// Remplace `a` par `b` (longueurs libres) dans la ligne d'en-tête.
+fn header_edit(f: &[u8], a: &str, b: &str) -> Vec<u8> {
+    let i = f.windows(a.len()).position(|w| w == a.as_bytes()).unwrap();
+    [&f[..i], b.as_bytes(), &f[i + a.len()..]].concat()
+}
+
+/// `kabel-2.2.0.kbak` a été écrit par kabel 2.2.0 : les numéros sont repartis de 0.0.1-alpha, il doit rester lisible.
+#[test]
+fn sauvegarde_de_l_ancienne_numerotation() {
+    let old = include_bytes!("fixtures/kbak/kabel-2.2.0.kbak");
+    let o = kbak::open(old, "phrase d'essai", "kabel", env!("CARGO_PKG_VERSION")).unwrap();
+    assert_eq!((o.header.generation, o.header.version.as_str()), (0, "2.2.0"));
+    assert_eq!(kbak::open(old, "autre", "kabel", "0.0.2-alpha"), Err(Error::Decrypt));
+    // même génération : ordre des versions ; en-tête authentifié : retirer le champ ne contourne rien
+    let new = kbak::create(&meta("0.0.9"), "p", &entries(), SALT, NONCE).unwrap();
+    assert!(matches!(kbak::open(&new, "p", "kabel", "0.0.2-alpha"), Err(Error::TooNew { .. })));
+    assert_eq!(kbak::open(&header_edit(&new, "\"generation\":1,", ""), "p", "kabel", "0.0.2-alpha"), Err(Error::Decrypt));
+    for g in ["2", "-1", "true", "1.5"] {
+        let f = header_edit(&new, "\"generation\":1", &format!("\"generation\":{g}"));
+        assert!(matches!(kbak::open(&f, "p", "kabel", "0.0.9"), Err(Error::BadHeader(_))), "{g}");
+    }
 }

@@ -1,6 +1,6 @@
 [package]
 name = "kabel"
-version = "0.0.1-alpha"
+version = "0.0.2-alpha"
 description = "kabel — étiquettes serveurs et câbles réseau pour Niimbot D110 (Windows, Android)"
 authors = ["Gregory Roche"]
 license = "AGPL-3.0-or-later"

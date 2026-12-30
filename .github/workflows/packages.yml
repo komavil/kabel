@@ -1,0 +1,86 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Builds the kabel files on GitHub: Windows x64 installer and portable version, Android APK. No secret is used and
+# nothing is published. The files are UNSIGNED: the Android package cannot be installed before it is signed, and the
+# built-in update refuses the installer. The signed files of the releases use keys kept outside the repository.
+name: packages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Installer (unsigned)
+        run: |
+          W=$(sed -n 's/^wasm-bindgen = "=\([0-9.]*\)".*/\1/p' app/Cargo.toml)
+          cargo install wasm-bindgen-cli --version "$W" --locked
+          npm ci
+          echo '{"bundle":{"createUpdaterArtifacts":false}}' > "$RUNNER_TEMP/unsigned.json"
+          npx tauri build --bundles nsis --config "$RUNNER_TEMP/unsigned.json"
+      - name: Files
+        run: |
+          V=$(node -p 'require("./src-tauri/tauri.conf.json").version')
+          mkdir -p out "portable/kabel/kabel-data"
+          REL=$(dirname "$(find . -path ./node_modules -prune -o -path '*/release/kabel.exe' -print | head -n1)")
+          cp "$REL/bundle/nsis/kabel_${V}_x64-setup.exe" "out/kabel-$V-windows-x64-setup-unsigned.exe"
+          cp "$REL/kabel.exe" portable/kabel/
+          echo "kabel portable mode: this folder holds all the data." > portable/kabel/kabel-data/README.txt
+          (cd portable && 7z a -tzip "../out/kabel-$V-windows-x64-portable-unsigned.zip" kabel > /dev/null)
+          ls -l out
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: kabel-windows-x64-unsigned
+          path: out/
+          if-no-files-found: error
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown,aarch64-linux-android,armv7-linux-androideabi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Android NDK
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;29.0.14206865" "build-tools;36.1.0" > /dev/null
+          echo "NDK_HOME=$ANDROID_HOME/ndk/29.0.14206865" >> "$GITHUB_ENV"
+      - name: APK (unsigned)
+        run: |
+          W=$(sed -n 's/^wasm-bindgen = "=\([0-9.]*\)".*/\1/p' app/Cargo.toml)
+          cargo install wasm-bindgen-cli --version "$W" --locked
+          npm ci
+          npx tauri android build --apk --target aarch64 armv7
+          V=$(node -p 'require("./src-tauri/tauri.conf.json").version')
+          mkdir -p out
+          cp src-tauri/gen/android/app/build/outputs/apk/universal/release/app-universal-release-unsigned.apk "out/kabel-$V-android-unsigned.apk"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: kabel-android-unsigned
+          path: out/
+          if-no-files-found: error

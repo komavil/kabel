@@ -24,6 +24,7 @@ if [[ "$QUOI" == windows || "$QUOI" == tout ]]; then
   CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_RUSTFLAGS="$R" npx tauri build --runner cargo-xwin --target x86_64-pc-windows-msvc
   REL=src-tauri/target/x86_64-pc-windows-msvc/release
   cp "$REL/bundle/nsis/kabel_${V}_x64-setup.exe" "dist/kabel-${V}-windows-x64-setup.exe"
+  cp "$REL/bundle/nsis/kabel_${V}_x64-setup.exe.sig" "dist/kabel-${V}-windows-x64-setup.exe.sig"
   python3 - "$V" "$REL/bundle/nsis/kabel_${V}_x64-setup.exe.sig" <<'PY'
 import datetime, json, sys
 v, sig = sys.argv[1], open(sys.argv[2]).read().strip()

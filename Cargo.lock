@@ -879,7 +879,7 @@ dependencies = [
 
 [[package]]
 name = "kabel-app"
-version = "0.0.1-alpha"
+version = "0.0.2-alpha"
 dependencies = [
  "base64",
  "futures",
@@ -896,7 +896,7 @@ dependencies = [
 
 [[package]]
 name = "kabel-core"
-version = "0.0.1-alpha"
+version = "0.0.2-alpha"
 dependencies = [
  "ab_glyph",
  "aes-gcm",
