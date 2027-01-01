@@ -8,7 +8,7 @@
 **Design and print labels for servers, switches and network cables** on a Niimbot D110. For Windows and Android. Alpha
 version.
 
-![Cable label with live preview](docs/screenshots/label-u11-en-light.png)
+![Cable label with live preview](docs/screenshots/label-increment-en-dark.png)
 
 ## Download
 
