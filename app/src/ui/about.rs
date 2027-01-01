@@ -14,6 +14,8 @@ use leptos::task::spawn_local;
 use serde_json::json;
 
 pub const LICENCE_URL: &str = "https://www.gnu.org/licenses/agpl-3.0.html";
+pub const SITE_FR: &str = "https://komavil.eu/fr/kabel/";
+pub const SITE_EN: &str = "https://komavil.eu/en/kabel/";
 pub const SOURCE_URL: &str = "https://github.com/komavil/kabel";
 
 /// Lien externe : nouvel onglet dans la PWA, navigateur du système dans l'appli installée (plugin opener).
@@ -112,6 +114,7 @@ pub fn view() -> impl IntoView {
                             <li><span class="k">{t("Version")}</span><span class="v mono">{VERSION}</span></li>
                             <li><span class="k">{t("Auteurs")}</span><span class="v">{t("Gregory Roche et Claude Code")}</span></li>
                             <li><span class="k">{t("Licence")}</span><span class="v">{lien(LICENCE_URL, "AGPL-3.0-or-later".to_string())}</span></li>
+                            <li><span class="k">{t("Site web")}</span><span class="v mono">{let u = if lang() == Lang::Fr { SITE_FR } else { SITE_EN }; lien(u, u.trim_start_matches("https://").to_string())}</span></li>
                             <li><span class="k">{t("Code source")}</span><span class="v mono">{lien(SOURCE_URL, "github.com/komavil/kabel".to_string())}</span></li>
                             <li><span class="k">{t("Confidentialité")}</span><span class="v w60">{t("Ce programme ne transmet aucune information à d'autres systèmes en réseau, sauf demande expresse de l'utilisateur ou de la personne qui l'installe ou l'utilise.")}</span></li>
                             <li><span class="k">{t("Marques")}</span><span class="v w60">{t("Les noms et logos cités (page Ports) sont des marques de leurs propriétaires respectifs ; logos Simple Icons, CC0.")}</span></li>
