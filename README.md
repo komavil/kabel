@@ -5,6 +5,8 @@
   </picture>
 </h1>
 
+**by [Komavil](https://komavil.eu)** · [GitHub](https://github.com/komavil) · [YouTube](https://www.youtube.com/@komavil)
+
 **Design and print labels for servers, switches and network cables** on a Niimbot D110. For Windows and Android. Alpha
 version.
 
